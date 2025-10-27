@@ -1,6 +1,6 @@
 # mulengas_C++_system_monitor
 
-**SysMonCPP** is a lightweight, cross-platform system performance monitor written in C++.  
+**mulengas_C++_system_monitor** is a lightweight, cross-platform system performance monitor written in C++.  
 It displays **CPU, RAM, and Disk usage** in real-time directly in the terminal. This project works on both **Windows** and **Linux**, with an easy-to-extend architecture for future metrics.
 
 ## Features
